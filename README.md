@@ -1,4 +1,5 @@
 #AI Workplace Productivity Assistant
+
 An AI-powered dashboard to automate workplace tasks.
 
 ## Live Demo (Lovable)
